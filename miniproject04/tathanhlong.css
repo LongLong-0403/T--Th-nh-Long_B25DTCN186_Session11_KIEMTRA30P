@@ -1,0 +1,154 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+.header{
+    width: 1920px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #C0392B;
+    padding: 30px 40px;
+    
+}
+.header .box{
+    padding-top: 15px;
+    width: 1920px;
+    height: 62px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.header .text{
+    width: 276px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px
+    ;
+    background-color: rgba(0, 255, 255, 0);
+}
+.header h1{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+.header p{
+    color: white;
+    font-size: 16px;
+}
+.main{
+    width: 1920px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main .box{
+    padding-top: 60px;
+    width: 1000px;
+    height: 360px;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    
+
+}
+.main .img{
+    width: 475px;
+    height: 365px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.section{
+    width: 1920px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.section h1{
+    padding-top: 80px;
+    color: #C0392B;
+    font-size: 24px;
+}
+.section.box1{
+    margin-top: 0;
+    width: 1200px;
+    height: 682.91px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: #d6a09200;
+    
+    padding: 0 80px;
+    
+}
+.section h1{
+    padding-top: 20px;
+    padding-bottom: 130px;
+    color: #E76F51;
+    font-size: 48px;
+    font-weight: bold;
+}
+.section .container{
+    background-color: #FFFFFF;
+    width: 300px;
+    height: 280px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 5px 10px rgb(0,0,0,0.15);
+    border-radius: 20px;
+    margin-bottom: 30px;
+    
+}
+.section img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    
+}
+.section h3{
+    padding-top: 20px;
+    padding-left: 20px;
+    color: black;
+    font-size: 25.6px;
+    font-weight: bold;
+
+} 
+.section.price{
+    margin-top: 15px;
+    padding-left: 20px;
+    color: #E76F51;
+    font-size: 24px;
+    font-weight: bold;
+}  
+.sectionp{
+    word-spacing: 7px;
+    margin-top: 15px;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25.6px;
+
+}
+.center{
+    display: flex;
+    text-align: center;
+    gap: 50px;
+}
+.footer{
+    background-color: #2C2C2C;
+    width: 1920px;
+    height: 78px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer p{
+    color: white;
+    font-size: 15px;
+}
